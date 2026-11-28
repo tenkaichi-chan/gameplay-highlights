@@ -1,0 +1,15 @@
+{
+  "name": "gameplay-highlights",
+  "version": "1.0.0",
+  "description": "Find the loudest, busiest moments in a gameplay recording with ffmpeg, and cut them into clips. No dependencies.",
+  "type": "module",
+  "bin": { "gameplay-highlights": "index.mjs" },
+  "exports": "./index.mjs",
+  "files": ["index.mjs"],
+  "scripts": { "test": "node test/check.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["gameplay", "highlights", "ffmpeg", "video", "clips", "shorts", "tiktok", "streamer", "vod", "cli"],
+  "author": "tenkaichi-chan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/tenkaichi-chan/gameplay-highlights.git" }
+}
